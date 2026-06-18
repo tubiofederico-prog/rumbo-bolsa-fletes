@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-graphite-50 text-graphite-900;
+}
+
+/* Scrollbar premium */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd2de;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aeb7c8;
+  background-clip: content-box;
+}
+
+/* Mapa mock: grilla tipo radar/satélite */
+.map-grid {
+  background-color: #0f141d;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(51, 97, 255, 0.18), transparent 55%),
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 38px 38px, 38px 38px;
+}
+
+.map-grid-light {
+  background-color: #eef2f7;
+  background-image:
+    linear-gradient(rgba(15, 20, 29, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 20, 29, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px, 32px 32px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+  }
+}
